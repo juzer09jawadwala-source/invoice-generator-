@@ -1,4 +1,4 @@
-﻿# 🧾 AI-Powered Smart Invoice Generator
+# 🧾 AI-Powered Smart Invoice Generator
 
 [![React](https://img.shields.io/badge/React-19.0-61DAFB?style=for-the-badge&logo=react)](https://react.dev/)
 [![TypeScript](https://img.shields.io/badge/TypeScript-5.8-blue?style=for-the-badge&logo=typescript)](https://www.typescriptlang.org/)
@@ -98,3 +98,37 @@ npm run preview
 ## 📄 License
 
 This project is licensed under the MIT License.
+
+---
+
+## Component Demonstrations
+
+Key UI components and modules included in this repository:
+
+- `src/components/AppShell.tsx`
+- `src/components/ClientsView.tsx`
+- `src/components/Dashboard.tsx`
+- `src/components/Editor.tsx`
+- `src/components/InvoiceBuilder.tsx`
+- `src/components/InvoicePreview.tsx`
+- `src/components/InvoicesList.tsx`
+- `src/components/ServicesView.tsx`
+
+**Usage Example:**
+```tsx
+// Import and mount any component from its module path, e.g.:
+import Component from "./src/components/AppShell";
+
+export function Demo() {
+  return <Component />;
+}
+```
+> Run the local dev server (`Installation` above) to explore all interactive component states in the browser.
+
+## Development Roadmap
+
+Planned features and open-source milestones are tracked in [ROADMAP.md](./ROADMAP.md).
+
+## Contributing
+
+Contributions, issues, and feature requests are welcome! See [CONTRIBUTING.md](./CONTRIBUTING.md) for guidelines.
